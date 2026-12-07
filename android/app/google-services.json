@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "647003428168",
+    "project_id": "suda-efe7d",
+    "storage_bucket": "suda-efe7d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647003428168:android:a7965d11d515980cb3cf7d",
+        "android_client_info": {
+          "package_name": "com.suda.suda_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPSej1iSFXl7PTrWdC6Hiagy8KgSxzImM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
